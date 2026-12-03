@@ -1,7 +1,7 @@
 {
   "name": "abdomenbefund",
   "productName": "Abdomenbefund",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Befundgenerator für Abdomensonographie",
   "author": "Abdomenbefund",
   "main": "src/main/main.js",
